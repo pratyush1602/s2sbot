@@ -1,0 +1,10 @@
+# Secrets
+.env
+*.env
+service_account.json
+*.json
+
+# Python
+venv/
+__pycache__/
+*.pyc
